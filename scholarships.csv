@@ -1,0 +1,33 @@
+
+
+id,title,country,university,coverage,deadline,image,website,description
+1,Chevening Scholarship,United Kingdom,UK Universities,Full funding,November 2026,https://upload.wikimedia.org/wikipedia/en/5/53/Chevening_logo.jpg,https://chevening.org,UK government scholarship
+2,DAAD Scholarship,Germany,German Universities,€850/month,October,https://upload.wikimedia.org/wikipedia/commons/3/3e/DAAD_logo.svg,https://daad.de,German government scholarship
+3,Fulbright Scholarship,USA,US Universities,Full funding,May,https://upload.wikimedia.org/wikipedia/commons/2/2d/Fulbright_Program_logo.svg,https://fulbrightprogram.org,US government scholarship
+4,Erasmus Mundus,Europe,Multiple Universities,Full funding,January,https://upload.wikimedia.org/wikipedia/commons/1/1a/Erasmus_Mundus_logo.svg,https://erasmus-plus.ec.europa.eu,Erasmus scholarship
+5,Gates Cambridge Scholarship,United Kingdom,University of Cambridge,Full funding,December,https://upload.wikimedia.org/wikipedia/en/8/84/Gates_Cambridge_Scholarship_logo.png,https://gatescambridge.org,Cambridge scholarship
+6,Australia Awards,Australia,Australian Universities,Full funding,April,https://upload.wikimedia.org/wikipedia/en/3/3c/Australia_Awards_logo.png,https://australiaawards.gov.au,Australian government scholarship
+7,MEXT Scholarship,Japan,Japanese Universities,Full funding,June,https://upload.wikimedia.org/wikipedia/en/5/5a/MEXT_logo.png,https://mext.go.jp,Japanese government scholarship
+8,Rhodes Scholarship,United Kingdom,University of Oxford,Full funding,September,https://upload.wikimedia.org/wikipedia/en/8/8d/Rhodes_Scholarship_logo.png,https://www.rhodeshouse.ox.ac.uk,Rhodes scholarship for outstanding students
+9,Schwarzman Scholars,China,Tsinghua University,Full funding,September,https://upload.wikimedia.org/wikipedia/commons/5/5a/Schwarzman_Scholars_logo.png,https://www.schwarzmanscholars.org,Leadership scholarship in China
+10,Gates Cambridge Scholarship,United Kingdom,University of Cambridge,Full funding,December,https://upload.wikimedia.org/wikipedia/en/8/84/Gates_Cambridge_Scholarship_logo.png,https://www.gatescambridge.org,Prestigious Cambridge scholarship
+11,Eiffel Excellence Scholarship,France,French Universities,Full funding,January,https://upload.wikimedia.org/wikipedia/commons/6/65/Eiffel_Scholarship_logo.png,https://www.campusfrance.org,Eiffel program by French government
+12,Swiss Government Excellence Scholarship,Switzerland,Swiss Universities,Full funding,December,https://upload.wikimedia.org/wikipedia/commons/0/0c/Swiss_Confederation_logo.svg,https://www.sbfi.admin.ch,Swiss government scholarship
+13,Hungary Stipendium Hungaricum,Hungary,Hungarian Universities,Full funding,January,https://upload.wikimedia.org/wikipedia/commons/5/59/Stipendium_Hungaricum_logo.png,https://stipendiumhungaricum.hu,Hungarian government scholarship
+14,Turkiye Burslari,Turkey,Turkish Universities,Full funding,February,https://upload.wikimedia.org/wikipedia/commons/2/2c/Turkiye_Burslari_logo.png,https://www.turkiyeburslari.gov.tr,Turkish government scholarship
+15,Chinese Government Scholarship,China,Chinese Universities,Full funding,April,https://upload.wikimedia.org/wikipedia/commons/1/12/CSC_logo.png,https://www.campuschina.org,Chinese government scholarship program
+16,Korean Government Scholarship,South Korea,Korean Universities,Full funding,March,https://upload.wikimedia.org/wikipedia/commons/6/69/KGSP_logo.png,https://www.studyinkorea.go.kr,Korean government scholarship
+17,New Zealand Scholarships,New Zealand,New Zealand Universities,Full funding,February,https://upload.wikimedia.org/wikipedia/commons/0/01/New_Zealand_Government_logo.svg,https://www.nzscholarships.govt.nz,New Zealand government scholarship
+18,Vanier Canada Graduate Scholarship,Canada,Canadian Universities,Full funding,November,https://upload.wikimedia.org/wikipedia/commons/b/b1/Government_of_Canada_logo.svg,https://vanier.gc.ca,Canadian graduate scholarship
+19,Commonwealth Scholarship,United Kingdom,UK Universities,Full funding,December,https://upload.wikimedia.org/wikipedia/commons/7/7c/Commonwealth_logo.svg,https://cscuk.fcdo.gov.uk,Commonwealth scholarship scheme
+20,ADB Japan Scholarship,Asia,Asian Universities,Full funding,April,https://upload.wikimedia.org/wikipedia/commons/4/4d/Asian_Development_Bank_logo.svg,https://www.adb.org,ADB Japan scholarship program
+21,Rotary Peace Fellowship,Global,Various Universities,Full funding,May,https://upload.wikimedia.org/wikipedia/commons/7/7e/Rotary_International_logo.svg,https://www.rotary.org,Rotary peace fellowship
+22,Google Generation Scholarship,Global,Various Universities,Partial funding,May,https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg,https://buildyourfuture.withgoogle.com,Google scholarship program
+23,Microsoft Scholarship,Global,Various Universities,Partial funding,June,https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg,https://www.microsoft.com,Microsoft student scholarship
+24,Facebook Fellowship,USA,US Universities,Full funding,October,https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo.svg,https://research.facebook.com,Fellowship by Meta
+25,Apple Scholars Program,USA,US Universities,Full funding,October,https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg,https://www.apple.com,Apple scholars program
+26,UNESCO Scholarship,Global,Various Universities,Full funding,July,https://upload.wikimedia.org/wikipedia/commons/9/90/UNESCO_logo.svg,https://www.unesco.org,UNESCO education scholarship
+27,World Bank Scholarship,Global,Partner Universities,Full funding,May,https://upload.wikimedia.org/wikipedia/commons/3/3b/World_Bank_Group_logo.svg,https://www.worldbank.org,World Bank scholarship program
+28,OPEC Fund Scholarship,Global,Various Universities,Full funding,April,https://upload.wikimedia.org/wikipedia/commons/7/7c/OPEC_logo.svg,https://www.opecfund.org,OPEC scholarship
+29,Joint Japan World Bank Scholarship,Global,Partner Universities,Full funding,May,https://upload.wikimedia.org/wikipedia/commons/3/3b/World_Bank_Group_logo.svg,https://www.worldbank.org,Joint Japan World Bank program
+30,Asian Development Bank Scholarship,Asia,Partner Universities,Full funding,April,https://upload.wikimedia.org/wikipedia/commons/4/4d/Asian_Development_Bank_logo.svg,https://www.adb.org,ADB scholarship program
